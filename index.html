@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LifeOnPlus - Smart Medicine Reminder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <audio id="alarmSound">
+    <source src="alarm.wav" type="audio/wav">
+</audio>  
+
+<header>
+    <h1>💊 LifeOnPlus</h1>
+    <p>Smart Medicine Reminder</p>
+</header>
+
+<div class="container">
+    <h2>Add Medicine</h2>
+
+    <form id="medicineForm">
+
+        <label>Medicine Name</label>
+        <input type="text" id="medicineName" placeholder="Enter medicine name">
+
+        <label>Dosage</label>
+        <input type="text" id="dosage" placeholder="Example: 1 Tablet">
+
+        <label>Reminder Time</label>
+        <input type="time" id="medicineTime">
+        <select id="language">
+    <option value="en-IN">English</option>
+    <option value="hi-IN">Hindi</option>
+    <option value="mr-IN">Marathi</option>
+</select>
+        <input type="file" id="medicineImage" accept="image/*">
+        <button type="submit">Add Medicine</button>
+
+    </form>
+    <input type="text" id="searchInput" placeholder="Search Medicine">
+    <h2>Medicine List</h2>
+
+    <div id="medicineList"></div>
+</div>
+
+<script src="script.js"></script>
+<audio id="alarmSound" src="alarm.mp3"></audio>
+
+</body>
+</html>
